@@ -1,0 +1,8 @@
+put 
+
+  <focus>
+    <followMouse>yes</followMouse>
+  </focus>
+
+in ~/.config/labwc/rc.xml
+before </labwc_config> and after </mouse>
